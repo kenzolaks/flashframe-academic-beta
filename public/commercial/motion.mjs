@@ -1,0 +1,1 @@
+export function recordingPlan(poses,countdown,fps=4,maxFrames=60){const max=Math.max(1,Math.min(Math.floor(maxFrames/poses),Math.ceil(countdown*fps)));return {max,interval:Math.max(1000/fps,countdown*1000/max)};}

@@ -1,0 +1,12 @@
+*
+!Dockerfile
+!app/
+!app/**
+!public/
+!public/**
+!docker/
+!docker/**
+**/.env*
+**/*.sqlite*
+**/*.private.*
+**/node_modules/

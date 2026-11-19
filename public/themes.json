@@ -1,0 +1,96 @@
+{
+  "catalog_version": "2026-11-02-b2c-mvp",
+  "disclaimer": "Tema orisinal, bukan afiliasi resmi dengan artis, konser, brand atau penyelenggara. Untuk memakai nama/logo/artwork berlisensi diperlukan izin.",
+  "themes": [
+    {
+      "id": "afterglow-concert",
+      "title": "Afterglow Concert",
+      "category": "Konser & musik",
+      "tag": "FOMO PICK",
+      "description": "Soft-pop nights, lights, and memories — vibe konser tanpa artwork resmi.",
+      "palette": {
+        "bg": "#262544",
+        "ink": "#faf0ff",
+        "accent": "#987bcc"
+      },
+      "headline": "AFTER THE SHOW",
+      "caption": "a night to remember",
+      "location_hint": "Jakarta · Concert night"
+    },
+    {
+      "id": "campus-crush",
+      "title": "Campus Crush",
+      "category": "Kampus",
+      "tag": "CAMPUS LIFE",
+      "description": "Warna pastel dan nuansa semester baru.",
+      "palette": {
+        "bg": "#ffe9b8",
+        "ink": "#443b68",
+        "accent": "#f8b5cf"
+      },
+      "headline": "CAMPUS DIARY",
+      "caption": "good grades, better memories",
+      "location_hint": "Campus · Indonesia"
+    },
+    {
+      "id": "date-night",
+      "title": "Date Night",
+      "category": "Pasangan",
+      "tag": "COUPLE FAVORITE",
+      "description": "Cute, dreamy, dan cocok untuk date bareng.",
+      "palette": {
+        "bg": "#f8ccda",
+        "ink": "#5a3548",
+        "accent": "#fff0f3"
+      },
+      "headline": "OUR LITTLE STORY",
+      "caption": "you + me + a photostrip",
+      "location_hint": "Date night"
+    },
+    {
+      "id": "city-after-dark",
+      "title": "City After Dark",
+      "category": "Lokasi",
+      "tag": "CITY VIBES",
+      "description": "Nuansa city lights; kota dapat ditulis sendiri.",
+      "palette": {
+        "bg": "#1c2b3b",
+        "ink": "#ffedc7",
+        "accent": "#be8970"
+      },
+      "headline": "CITY AFTER DARK",
+      "caption": "the city looks good on us",
+      "location_hint": "Jakarta · City walk"
+    },
+    {
+      "id": "bestie-era",
+      "title": "Bestie Era",
+      "category": "Teman",
+      "tag": "FRIENDSHIP",
+      "description": "Untuk sahabat, circle, dan foto bareng teman.",
+      "palette": {
+        "bg": "#cfe6e9",
+        "ink": "#324b62",
+        "accent": "#9f9adf"
+      },
+      "headline": "BESTIE ERA",
+      "caption": "we were here together",
+      "location_hint": "Bestie day out"
+    },
+    {
+      "id": "indie-midnight",
+      "title": "Indie Midnight",
+      "category": "Konser & musik",
+      "tag": "NEW DROP",
+      "description": "Moody midnight, grainy film-look, dan afterparty.",
+      "palette": {
+        "bg": "#211f29",
+        "ink": "#f5eddf",
+        "accent": "#a57d69"
+      },
+      "headline": "MIDNIGHT FILM",
+      "caption": "from this night, with love",
+      "location_hint": "Live music night"
+    }
+  ]
+}
