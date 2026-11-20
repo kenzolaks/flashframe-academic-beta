@@ -5,7 +5,7 @@ Demos akademik gratis untuk Vercel Hobby. Tidak ada pembayaran riil, akun admin,
 ## Arsitektur
 
 - Situs statis HTTPS. Jalankan `npm run build`; output yang dipublikasikan hanya `dist/` melalui `vercel.json`.
-- Kamera, frame 2–6 pose, retake, filter/stiker/teks, PNG/GIF dan MP4 diproses di browser. PHP/Docker tetap hanya sebagai fallback lokal lama; tidak digunakan atau dipublikasikan sebagai runtime Vercel.
+- Kamera, frame 2–6 pose, retake, filter/stiker/teks, PNG/GIF dan MP4 diproses di browser. Konfigurasi Docker/Render akademik lama diarsipkan pada project induk. Sumber PHP fallback tidak dipublikasikan oleh build statis; Commercial lokal tetap memakai Docker aslinya.
 - Nama panggilan opsional dan persetujuan pemrosesan lokal; tidak meminta email/HP asli.
 - Foto tidak diunggah. Galeri disimpan di IndexedDB browser yang sama, maksimal 30 menit atau sampai data browser dihapus. Tautan galeri tidak memindahkan foto ke perangkat lain. Unduh hasil langsung.
 - MP4 memakai WebCodecs H264 jika browser mendukung. Bila tidak, UI menyatakan batasannya dan PNG/GIF tetap tersedia. Video raw tidak memiliki audio atau dekorasi; Animated GIF memakai hasil editor.
