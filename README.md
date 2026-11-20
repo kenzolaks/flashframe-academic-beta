@@ -1,5 +1,7 @@
 # FlashFrame Academic Demo — Color Pop V2
 
+URL publik: https://flashframe-academic-beta.vercel.app — Vercel Hobby, FlashFrame Studio. Repository privat ini terhubung ke production branch `main`; push berikutnya memakai URL yang sama.
+
 Demos akademik gratis untuk Vercel Hobby. Tidak ada pembayaran riil, akun admin, database bisnis, n8n, email, Telegram, Drive, Sheets atau Hermes bisnis di deployment ini.
 
 ## Arsitektur
@@ -20,3 +22,7 @@ Buka situs → Mulai Sesi → setujui pemrosesan lokal → pilih paket gratis �
 Tidak ada secret atau integrasi bisnis. `build-static.cjs` mengecualikan PHP, konfigurasi Apache, dan bundle lama dari output publik. Sumber deployment diaudit oleh `scripts/audit_academic_v2.cjs` pada project induk. Jangan menambahkan `.env`, database, foto pelanggan atau token akses ke repository. Dependensi encoder disimpan lokal dan lisensinya ada pada `public/commercial/vendor/`.
 
 Vercel Hobby hanya untuk demonstrasi akademik/nonkomersial, bukan hosting kiosk komersial. Tidak memerlukan persistent disk atau worker.
+
+## Verifikasi 20 November 2026
+
+Alur HTTPS tanpa login diuji dengan kamera sintetis: capture, retake, editor teks, unduh PNG, dua GIF 12 frame, MP4 H264 12 frame tanpa audio, dan galeri mobile. Gallery menolak capability salah, browser lain, dan sesi kedaluwarsa. Rute admin/API bisnis/database/.env mengembalikan 404. Izin dan kualitas webcam fisik tetap bergantung perangkat pengunjung.
