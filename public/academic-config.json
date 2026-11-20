@@ -25,8 +25,17 @@
         "checkEmail": "Periksa paket demo Anda. Tidak ada pembayaran atau email yang dikirim.",
         "confirmContact": "Ubah nama panggilan",
         "guidePayment": "Lanjutkan simulasi pembayaran gratis. Tidak ada uang atau QRIS riil.",
-        "resultIntro": "Unduh PNG langsung sekarang. QR Gallery hanya alternatif sementara.",
+        "resultIntro": "Unduh hasil langsung. Galeri lokal hanya tersedia di browser dan perangkat ini.",
+        "guideDownload": "Unduh PNG, GIF atau MP4 langsung. Galeri lokal tersedia di browser yang sama.",
         "successDemo": "Simulasi gratis berhasil. Tidak ada uang yang dibayarkan."
+      },
+      "en": {
+        "checkEmail": "Review your free demo package. No payment or email is sent.",
+        "confirmContact": "Edit nickname",
+        "guidePayment": "Continue with the free payment simulation. No real QRIS or money is used.",
+        "guideDownload": "Download PNG, GIF or MP4 directly. The local gallery works in this browser only.",
+        "resultIntro": "Download your files directly. The local gallery is available in this browser and device only.",
+        "successDemo": "Free simulation complete. No money was charged."
       }
     }
   },
