@@ -1,0 +1,10 @@
+.git/
+.vercel/
+dist/
+app/
+docker/
+Dockerfile
+render.yaml
+.env*
+**/*.sqlite*
+**/*.private.*

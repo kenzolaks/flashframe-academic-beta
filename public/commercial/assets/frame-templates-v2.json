@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "v2-classic-duo",
+    "title": "Classic Duo",
+    "category": "Classic",
+    "headline": "Classic Duo",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFF9EE",
+      "ink": "#26334A",
+      "accent": "#F5C84D"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 950
+    },
+    "slots": [
+      {
+        "x": 0.09,
+        "y": 0.1368421052631579,
+        "w": 0.82,
+        "h": 0.32105263157894737,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.09,
+        "y": 0.5052631578947369,
+        "w": 0.82,
+        "h": 0.32105263157894737,
+        "pose": 1,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-classic-duo.svg",
+    "active": true,
+    "order": -200,
+    "photo_count": 2,
+    "style": "vertical",
+    "package_ids": []
+  },
+  {
+    "id": "v2-classic-trio",
+    "title": "Classic Trio",
+    "category": "Classic",
+    "headline": "Classic Trio",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFF9EE",
+      "ink": "#26334A",
+      "accent": "#F29C91"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1300
+    },
+    "slots": [
+      {
+        "x": 0.09,
+        "y": 0.1,
+        "w": 0.82,
+        "h": 0.23461538461538461,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.09,
+        "y": 0.36923076923076925,
+        "w": 0.82,
+        "h": 0.23461538461538461,
+        "pose": 1,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.09,
+        "y": 0.6384615384615384,
+        "w": 0.82,
+        "h": 0.23461538461538461,
+        "pose": 2,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-classic-trio.svg",
+    "active": true,
+    "order": -199,
+    "photo_count": 3,
+    "style": "vertical",
+    "package_ids": []
+  },
+  {
+    "id": "v2-retro-four",
+    "title": "Analog Four",
+    "category": "Retro Film",
+    "headline": "Analog Four",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#26334A",
+      "ink": "#FFF9EE",
+      "accent": "#F5C84D"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1100
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 1,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.5125,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 2,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.52,
+        "y": 0.5125,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 3,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-retro-four.svg",
+    "active": true,
+    "order": -198,
+    "photo_count": 4,
+    "style": "film",
+    "package_ids": []
+  },
+  {
+    "id": "v2-retro-five",
+    "title": "Film Journal",
+    "category": "Retro Film",
+    "headline": "Film Journal",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#EFE4D0",
+      "ink": "#26334A",
+      "accent": "#F29C91"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1300
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 1,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 2,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.52,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 3,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      },
+      {
+        "x": 0.08,
+        "y": 0.64,
+        "w": 0.84,
+        "h": 0.22999999999999998,
+        "pose": 4,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 4
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-retro-five.svg",
+    "active": true,
+    "order": -197,
+    "photo_count": 5,
+    "style": "film",
+    "package_ids": []
+  },
+  {
+    "id": "v2-korean-duo",
+    "title": "Soft Seoul",
+    "category": "Korean Minimalist",
+    "headline": "Soft Seoul",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFFFFF",
+      "ink": "#26334A",
+      "accent": "#99C9AD"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1150
+    },
+    "slots": [
+      {
+        "x": 0.13,
+        "y": 0.15,
+        "w": 0.74,
+        "h": 0.28,
+        "pose": 0,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.13,
+        "y": 0.52,
+        "w": 0.74,
+        "h": 0.28,
+        "pose": 1,
+        "rotation": 3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-korean-duo.svg",
+    "active": true,
+    "order": -196,
+    "photo_count": 2,
+    "style": "polaroid",
+    "package_ids": []
+  },
+  {
+    "id": "v2-korean-four",
+    "title": "Minimal Grid",
+    "category": "Korean Minimalist",
+    "headline": "Minimal Grid",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFFFFF",
+      "ink": "#26334A",
+      "accent": "#A9D3EB"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1100
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 1,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.5125,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 2,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.52,
+        "y": 0.5125,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 3,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-korean-four.svg",
+    "active": true,
+    "order": -195,
+    "photo_count": 4,
+    "style": "grid",
+    "package_ids": []
+  },
+  {
+    "id": "v2-love-three",
+    "title": "Love Notes",
+    "category": "Love",
+    "headline": "Love Notes",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#F4BDD9",
+      "ink": "#26334A",
+      "accent": "#F29C91"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1100
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 0,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 1,
+        "rotation": 3,
+        "mask": "rounded",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.5125,
+        "w": 0.84,
+        "h": 0.3575,
+        "pose": 2,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-love-three.svg",
+    "active": true,
+    "order": -194,
+    "photo_count": 3,
+    "style": "collage",
+    "package_ids": []
+  },
+  {
+    "id": "v2-bestie-six",
+    "title": "Bestie Club",
+    "category": "Bestie",
+    "headline": "Bestie Club",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#A8A3E3",
+      "ink": "#26334A",
+      "accent": "#F5C84D"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1300
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 1,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 2,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.52,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 3,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      },
+      {
+        "x": 0.08,
+        "y": 0.64,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 4,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 4
+      },
+      {
+        "x": 0.52,
+        "y": 0.64,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 5,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 5
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-bestie-six.svg",
+    "active": true,
+    "order": -193,
+    "photo_count": 6,
+    "style": "grid",
+    "package_ids": []
+  },
+  {
+    "id": "v2-music-four",
+    "title": "Side A Memories",
+    "category": "Music & Concert",
+    "headline": "Side A Memories",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFF9EE",
+      "ink": "#26334A",
+      "accent": "#F29C91"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1100
+    },
+    "slots": [
+      {
+        "x": 0.09,
+        "y": 0.13,
+        "w": 0.82,
+        "h": 0.33,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.09,
+        "y": 0.5,
+        "w": 0.39,
+        "h": 0.155,
+        "pose": 1,
+        "rotation": 2,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.52,
+        "y": 0.5,
+        "w": 0.39,
+        "h": 0.155,
+        "pose": 2,
+        "rotation": -2,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.09,
+        "y": 0.6799999999999999,
+        "w": 0.39,
+        "h": 0.155,
+        "pose": 3,
+        "rotation": 2,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-music-four.svg",
+    "active": true,
+    "order": -192,
+    "photo_count": 4,
+    "style": "editorial",
+    "package_ids": []
+  },
+  {
+    "id": "v2-music-six",
+    "title": "Encore Contact Sheet",
+    "category": "Music & Concert",
+    "headline": "Encore Contact Sheet",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#26334A",
+      "ink": "#FFF9EE",
+      "accent": "#A9D3EB"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1300
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 1,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 2,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.52,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 3,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      },
+      {
+        "x": 0.08,
+        "y": 0.64,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 4,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 4
+      },
+      {
+        "x": 0.52,
+        "y": 0.64,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 5,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 5
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-music-six.svg",
+    "active": true,
+    "order": -191,
+    "photo_count": 6,
+    "style": "film",
+    "package_ids": []
+  },
+  {
+    "id": "v2-halloween-three",
+    "title": "Midnight Treats",
+    "category": "Halloween",
+    "headline": "Midnight Treats",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFF0D6",
+      "ink": "#26334A",
+      "accent": "#EFA65A"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1100
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 0,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.3575,
+        "pose": 1,
+        "rotation": 3,
+        "mask": "rounded",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.5125,
+        "w": 0.84,
+        "h": 0.3575,
+        "pose": 2,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-halloween-three.svg",
+    "active": true,
+    "order": -190,
+    "photo_count": 3,
+    "style": "collage",
+    "package_ids": []
+  },
+  {
+    "id": "v2-birthday-five",
+    "title": "Birthday Diary",
+    "category": "Birthday",
+    "headline": "Birthday Diary",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#F4BDD9",
+      "ink": "#26334A",
+      "accent": "#F5C84D"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1300
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 0,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 1,
+        "rotation": 3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 2,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.52,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 3,
+        "rotation": 3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      },
+      {
+        "x": 0.08,
+        "y": 0.64,
+        "w": 0.84,
+        "h": 0.22999999999999998,
+        "pose": 4,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 4
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-birthday-five.svg",
+    "active": true,
+    "order": -189,
+    "photo_count": 5,
+    "style": "scrapbook",
+    "package_ids": []
+  },
+  {
+    "id": "v2-graduation-four",
+    "title": "Class of Memories",
+    "category": "Graduation",
+    "headline": "Class of Memories",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFF9EE",
+      "ink": "#26334A",
+      "accent": "#99C9AD"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1100
+    },
+    "slots": [
+      {
+        "x": 0.09,
+        "y": 0.13,
+        "w": 0.82,
+        "h": 0.33,
+        "pose": 0,
+        "rotation": 0,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.09,
+        "y": 0.5,
+        "w": 0.39,
+        "h": 0.155,
+        "pose": 1,
+        "rotation": 2,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.52,
+        "y": 0.5,
+        "w": 0.39,
+        "h": 0.155,
+        "pose": 2,
+        "rotation": -2,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.09,
+        "y": 0.6799999999999999,
+        "w": 0.39,
+        "h": 0.155,
+        "pose": 3,
+        "rotation": 2,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-graduation-four.svg",
+    "active": true,
+    "order": -188,
+    "photo_count": 4,
+    "style": "editorial",
+    "package_ids": []
+  },
+  {
+    "id": "v2-seasonal-duo",
+    "title": "Bloom Season",
+    "category": "Seasonal",
+    "headline": "Bloom Season",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#E9F1E7",
+      "ink": "#26334A",
+      "accent": "#F29C91"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1150
+    },
+    "slots": [
+      {
+        "x": 0.13,
+        "y": 0.15,
+        "w": 0.74,
+        "h": 0.28,
+        "pose": 0,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.13,
+        "y": 0.52,
+        "w": 0.74,
+        "h": 0.28,
+        "pose": 1,
+        "rotation": 3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-seasonal-duo.svg",
+    "active": true,
+    "order": -187,
+    "photo_count": 2,
+    "style": "polaroid",
+    "package_ids": []
+  },
+  {
+    "id": "v2-doodle-six",
+    "title": "Little Happy Things",
+    "category": "Cute & Doodle",
+    "headline": "Little Happy Things",
+    "caption": "Little Moments. Big Memories.",
+    "location_hint": "FlashFrame!",
+    "tag": "COLOR POP",
+    "palette": {
+      "bg": "#FFF9EE",
+      "ink": "#26334A",
+      "accent": "#A9D3EB"
+    },
+    "canvas": {
+      "width": 600,
+      "height": 1300
+    },
+    "slots": [
+      {
+        "x": 0.08,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 0,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 0
+      },
+      {
+        "x": 0.52,
+        "y": 0.13,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 1,
+        "rotation": 3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 1
+      },
+      {
+        "x": 0.08,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 2,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 2
+      },
+      {
+        "x": 0.52,
+        "y": 0.385,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 3,
+        "rotation": 3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 3
+      },
+      {
+        "x": 0.08,
+        "y": 0.64,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 4,
+        "rotation": -3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 4
+      },
+      {
+        "x": 0.52,
+        "y": 0.64,
+        "w": 0.4,
+        "h": 0.22999999999999998,
+        "pose": 5,
+        "rotation": 3,
+        "mask": "rect",
+        "fit": "cover",
+        "layer": 5
+      }
+    ],
+    "background_asset": "/commercial/assets/frame-v2-doodle-six.svg",
+    "active": true,
+    "order": -186,
+    "photo_count": 6,
+    "style": "scrapbook",
+    "package_ids": []
+  }
+]

@@ -1,13 +1,22 @@
-# FlashFrame Academic Beta
+# FlashFrame Academic Demo — Color Pop V2
 
-Demo gratis untuk pengumpulan kuliah. Source UI berasal dari FlashFrame terbaru; backend akademik terisolasi tanpa credential atau layanan bisnis.
+Demos akademik gratis untuk Vercel Hobby. Tidak ada pembayaran riil, akun admin, database bisnis, n8n, email, Telegram, Drive, Sheets atau Hermes bisnis di deployment ini.
 
-Deploy Render Blueprint dari `render.yaml`, atau Web Service Docker, branch `main`, Free, Singapore, health check `/healthz`, auto-deploy On Commit. Port default 10000 mengikuti `PORT`. Tidak perlu database, disk, worker, environment secret, atau layanan berbayar.
+## Arsitektur
 
-Render memberi `RENDER_EXTERNAL_URL` otomatis. QR Gallery memakai origin HTTPS tersebut. Akses foto maksimal 30 menit setelah hasil disimpan, dan dapat berakhir lebih cepat saat layanan restart, redeploy, atau tidur. Unduh PNG/GIF/MP4 langsung ke perangkat. Salinan PNG dibuat di browser sebelum upload, sehingga tetap bisa diunduh bila server gagal. Saat layanan tidak aktif 15 menit, kunjungan berikutnya mengalami cold start sekitar satu menit.
+- Situs statis HTTPS. Jalankan `npm run build`; output yang dipublikasikan hanya `dist/` melalui `vercel.json`.
+- Kamera, frame 2–6 pose, retake, filter/stiker/teks, PNG/GIF dan MP4 diproses di browser. PHP/Docker tetap hanya sebagai fallback lokal lama; tidak digunakan atau dipublikasikan sebagai runtime Vercel.
+- Nama panggilan opsional dan persetujuan pemrosesan lokal; tidak meminta email/HP asli.
+- Foto tidak diunggah. Galeri disimpan di IndexedDB browser yang sama, maksimal 30 menit atau sampai data browser dihapus. Tautan galeri tidak memindahkan foto ke perangkat lain. Unduh hasil langsung.
+- MP4 memakai WebCodecs H264 jika browser mendukung. Bila tidak, UI menyatakan batasannya dan PNG/GIF tetap tersedia. Video raw tidak memiliki audio atau dekorasi; Animated GIF memakai hasil editor.
+- Kamera memerlukan izin pengguna dan HTTPS/localhost. Chrome/Edge terbaru direkomendasikan. Uji otomatis memakai kamera sintetis, bukan bukti webcam fisik.
 
-Sesi terpisah per pengunjung, token acak 256 bit, Gallery tidak memiliki daftar publik, cookie HttpOnly/SameSite, batas request/storage, pemrosesan FFmpeg satu per satu, maksimum 18 frame dan 360 px untuk GIF/MP4. Tanpa background worker: proses media dipicu satu request setelah PNG tersedia; kegagalan animasi tidak menghilangkan PNG. Tidak ada audio. Tidak ada Midtrans, n8n, email, Drive, Sheets, Telegram atau admin.
+## Penggunaan
 
-Preview lokal terisolasi: `docker build -t flashframe-academic:beta .` lalu `docker run --rm -p 127.0.0.1:8100:10000 flashframe-academic:beta`. Preview ini tidak memakai volume atau port Commercial 8098.
+Buka situs → Mulai Sesi → setujui pemrosesan lokal → pilih paket gratis → simulasi → pilih bingkai → foto/retake → edit → unduh PNG/GIF/MP4. Tidak memerlukan laptop pemilik layanan.
 
-Update source akademik pada repository ini lalu push ke main; Render memperbarui layanan dengan URL tetap. Penggantian nama service/domain tidak diperlukan untuk update. Jangan menyalin `.env`, DB, backup, foto atau riwayat Git dari repository lain.
+## Keamanan dan batas
+
+Tidak ada secret atau integrasi bisnis. `build-static.cjs` mengecualikan PHP, konfigurasi Apache, dan bundle lama dari output publik. Sumber deployment diaudit oleh `scripts/audit_academic_v2.cjs` pada project induk. Jangan menambahkan `.env`, database, foto pelanggan atau token akses ke repository. Dependensi encoder disimpan lokal dan lisensinya ada pada `public/commercial/vendor/`.
+
+Vercel Hobby hanya untuk demonstrasi akademik/nonkomersial, bukan hosting kiosk komersial. Tidak memerlukan persistent disk atau worker.

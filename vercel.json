@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node build-static.cjs",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {"source":"/","destination":"/commercial/kiosk.html"},
+    {"source":"/kiosk","destination":"/commercial/kiosk.html"},
+    {"source":"/gallery","destination":"/commercial/gallery.html"},
+    {"source":"/healthz","destination":"/health.json"}
+  ],
+  "headers":[{"source":"/(.*)","headers":[
+    {"key":"X-Content-Type-Options","value":"nosniff"},
+    {"key":"Referrer-Policy","value":"no-referrer"},
+    {"key":"X-Frame-Options","value":"DENY"},
+    {"key":"Permissions-Policy","value":"camera=(self), microphone=()"},
+    {"key":"Content-Security-Policy","value":"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"}
+  ]}]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "v2-heart",
+    "title": "heart",
+    "category": "Love",
+    "asset": "/commercial/assets/sticker-v2-heart.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 20
+  },
+  {
+    "id": "v2-star",
+    "title": "star",
+    "category": "Stars",
+    "asset": "/commercial/assets/sticker-v2-star.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 21
+  },
+  {
+    "id": "v2-pumpkin",
+    "title": "pumpkin",
+    "category": "Halloween",
+    "asset": "/commercial/assets/sticker-v2-pumpkin.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 22
+  },
+  {
+    "id": "v2-bat",
+    "title": "bat",
+    "category": "Halloween",
+    "asset": "/commercial/assets/sticker-v2-bat.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 23
+  },
+  {
+    "id": "v2-vinyl",
+    "title": "vinyl",
+    "category": "Music",
+    "asset": "/commercial/assets/sticker-v2-vinyl.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 24
+  },
+  {
+    "id": "v2-cap",
+    "title": "cap",
+    "category": "Graduation",
+    "asset": "/commercial/assets/sticker-v2-cap.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 25
+  },
+  {
+    "id": "v2-flower",
+    "title": "flower",
+    "category": "Flowers",
+    "asset": "/commercial/assets/sticker-v2-flower.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 26
+  },
+  {
+    "id": "v2-ribbon",
+    "title": "ribbon",
+    "category": "Ribbon",
+    "asset": "/commercial/assets/sticker-v2-ribbon.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 27
+  },
+  {
+    "id": "v2-cake",
+    "title": "cake",
+    "category": "Birthday",
+    "asset": "/commercial/assets/sticker-v2-cake.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 28
+  },
+  {
+    "id": "v2-headphones",
+    "title": "headphones",
+    "category": "Music",
+    "asset": "/commercial/assets/sticker-v2-headphones.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 29
+  },
+  {
+    "id": "v2-butterfly",
+    "title": "butterfly",
+    "category": "World",
+    "asset": "/commercial/assets/sticker-v2-butterfly.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 30
+  },
+  {
+    "id": "v2-confetti",
+    "title": "confetti",
+    "category": "Birthday",
+    "asset": "/commercial/assets/sticker-v2-confetti.svg",
+    "active": true,
+    "default_size": 0.18,
+    "order": 31
+  }
+]

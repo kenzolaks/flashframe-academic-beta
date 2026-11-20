@@ -1,0 +1,110 @@
+[
+  {
+    "id": "camera",
+    "title": "Camera",
+    "category": "Retro",
+    "asset": "/commercial/assets/camera.svg",
+    "active": true,
+    "order": 0,
+    "default_size": 0.18
+  },
+  {
+    "id": "heart",
+    "title": "Heart",
+    "category": "Love",
+    "asset": "/commercial/assets/heart.svg",
+    "active": true,
+    "order": 1,
+    "default_size": 0.18
+  },
+  {
+    "id": "star",
+    "title": "Star",
+    "category": "Stars",
+    "asset": "/commercial/assets/star.svg",
+    "active": true,
+    "order": 2,
+    "default_size": 0.18
+  },
+  {
+    "id": "sparkle",
+    "title": "Kilau",
+    "category": "Stars",
+    "asset": "/commercial/assets/sparkle.svg",
+    "active": true,
+    "order": 3,
+    "default_size": 0.18
+  },
+  {
+    "id": "smile",
+    "title": "Smile",
+    "category": "Cute",
+    "asset": "/commercial/assets/smile.svg",
+    "active": true,
+    "order": 4,
+    "default_size": 0.18
+  },
+  {
+    "id": "music",
+    "title": "Music",
+    "category": "Music",
+    "asset": "/commercial/assets/music.svg",
+    "active": true,
+    "order": 5,
+    "default_size": 0.18
+  },
+  {
+    "id": "planet",
+    "title": "Planet",
+    "category": "World",
+    "asset": "/commercial/assets/planet.svg",
+    "active": true,
+    "order": 6,
+    "default_size": 0.18
+  },
+  {
+    "id": "flower",
+    "title": "Flower",
+    "category": "Seasonal",
+    "asset": "/commercial/assets/flower.svg",
+    "active": true,
+    "order": 7,
+    "default_size": 0.18
+  },
+  {
+    "id": "ticket",
+    "title": "Ticket",
+    "category": "Retro",
+    "asset": "/commercial/assets/ticket.svg",
+    "active": true,
+    "order": 8,
+    "default_size": 0.18
+  },
+  {
+    "id": "strip",
+    "title": "Photostrip",
+    "category": "Bestie",
+    "asset": "/commercial/assets/strip.svg",
+    "active": true,
+    "order": 9,
+    "default_size": 0.18
+  },
+  {
+    "id": "phone",
+    "title": "Phone",
+    "category": "World",
+    "asset": "/commercial/assets/phone.svg",
+    "active": true,
+    "order": 10,
+    "default_size": 0.18
+  },
+  {
+    "id": "peace",
+    "title": "Peace!",
+    "category": "Bestie",
+    "asset": "/commercial/assets/peace.svg",
+    "active": true,
+    "order": 11,
+    "default_size": 0.18
+  }
+]
