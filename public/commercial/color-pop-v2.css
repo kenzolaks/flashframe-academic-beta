@@ -14,5 +14,5 @@
 
 dialog{color:var(--navy);font-family:inherit}.v2-package-visual>img{flex-shrink:1;min-width:0}
 
-.academic-downloads{display:flex;flex-wrap:wrap;gap:8px}.academic-downloads .button,.academic-downloads button{min-height:48px;font-size:12px}.academic-downloads~.hint{display:none}.v2-results .qr{max-height:220px}.v2-results .qr-info{gap:8px}.v2-results #result-email{font-size:11px}
+.public-downloads{display:flex;flex-wrap:wrap;gap:8px}.public-downloads .button,.public-downloads button{min-height:48px;font-size:12px}.public-downloads~.hint{display:none}.v2-results .qr{max-height:220px}.v2-results .qr-info{gap:8px}.v2-results #result-email{font-size:11px}
 .v2-promo-asset{width:42px;height:42px;object-fit:contain;position:absolute;right:10px;top:10px}.v2-promo:has(.v2-promo-asset){padding-right:64px}

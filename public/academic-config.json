@@ -22,20 +22,40 @@
     "virtual_keyboard": false,
     "translations": {
       "id": {
-        "checkEmail": "Periksa paket demo Anda. Tidak ada pembayaran atau email yang dikirim.",
-        "confirmContact": "Ubah nama panggilan",
-        "guidePayment": "Lanjutkan simulasi pembayaran gratis. Tidak ada uang atau QRIS riil.",
-        "resultIntro": "Unduh hasil langsung. Galeri lokal hanya tersedia di browser dan perangkat ini.",
-        "guideDownload": "Unduh PNG, GIF atau MP4 langsung. Galeri lokal tersedia di browser yang sama.",
-        "successDemo": "Simulasi gratis berhasil. Tidak ada uang yang dibayarkan."
+        "checkEmail": "Periksa data dan harga paket sebelum mencoba kamera.",
+        "confirmContact": "Ubah data pelanggan",
+        "guidePayment": "Lihat harga normal dan ketersediaan QRIS Sandbox. Situs ini tidak memproses pembayaran.",
+        "guideDownload": "Simpan PNG, GIF, dan MP4 langsung dari perangkat ini.",
+        "resultIntro": "Simpan hasil langsung. Galeri browser hanya tersedia pada perangkat ini.",
+        "publicScope": "Presentasi publik FlashFrame dengan kamera dan editor. Transaksi serta pengiriman otomatis tersedia pada sistem booth, bukan melalui situs ini.",
+        "publicPrivacy": "Nama, email, dan nomor HP hanya disimpan pada browser ini untuk sesi presentasi. Tidak dikirim ke server atau layanan bisnis.",
+        "publicConsent": "Saya menyetujui pemrosesan data dan foto di browser ini, maksimal 30 menit atau sampai data browser dihapus.",
+        "publicPayment": "Pembayaran belum tersedia di situs presentasi ini. Sistem booth memakai QRIS Sandbox (simulasi, bukan pembayaran riil). Mencoba kamera tidak membuat pembayaran, invoice, atau pesanan bisnis.",
+        "packagePrice": "Harga paket",
+        "tryCamera": "Coba Kamera & Editor",
+        "choosePackage": "Pilih Paket",
+        "sampleNotice": "Contoh hasil",
+        "sample": "CONTOH HASIL",
+        "welcomeCopy": "Little Moments. Big Memories.",
+        "welcomeDetail": "Pilih paket, temukan bingkai favorit, dan abadikan momenmu dengan FlashFrame."
       },
       "en": {
-        "checkEmail": "Review your free demo package. No payment or email is sent.",
-        "confirmContact": "Edit nickname",
-        "guidePayment": "Continue with the free payment simulation. No real QRIS or money is used.",
-        "guideDownload": "Download PNG, GIF or MP4 directly. The local gallery works in this browser only.",
-        "resultIntro": "Download your files directly. The local gallery is available in this browser and device only.",
-        "successDemo": "Free simulation complete. No money was charged."
+        "checkEmail": "Review your details and package price before trying the camera.",
+        "confirmContact": "Edit customer details",
+        "guidePayment": "Review normal pricing and QRIS Sandbox availability. This site does not process payments.",
+        "guideDownload": "Save PNG, GIF and MP4 directly on this device.",
+        "resultIntro": "Save your results directly. The browser gallery is available on this device only.",
+        "publicScope": "FlashFrame public presentation with camera and editor. Transactions and automated delivery are available on the booth system, not through this site.",
+        "publicPrivacy": "Your name, email and phone are stored only in this browser for the presentation session. They are not sent to a server or business service.",
+        "publicConsent": "I agree to local browser processing of my details and photos for up to 30 minutes or until browser data is cleared.",
+        "publicPayment": "Payments are unavailable on this presentation site. The booth system uses QRIS Sandbox (simulation, not real money). Trying the camera creates no payment, invoice or business order.",
+        "packagePrice": "Package price",
+        "tryCamera": "Try Camera & Editor",
+        "choosePackage": "Choose Package",
+        "sampleNotice": "Output preview",
+        "sample": "OUTPUT PREVIEW",
+        "welcomeCopy": "Little Moments. Big Memories.",
+        "welcomeDetail": "Choose a package, find your favourite frame and capture your moment with FlashFrame."
       }
     }
   },
@@ -63,8 +83,10 @@
     "slides": [
       {
         "active": true,
-        "title": "Academic Demo · Gratis",
-        "text": "Tanpa kontak asli, tanpa pembayaran. Unduh hasil langsung.",
+        "title": "Color Pop · Your Moment",
+        "title_en": "Color Pop · Your Moment",
+        "text": "Bingkai 2–6 pose, filter, stiker, PNG, GIF dan video.",
+        "text_en": "2–6 pose frames, filters, stickers, PNG, GIF and video.",
         "asset": "/commercial/assets/guide-v2-download.svg"
       }
     ]
@@ -72,12 +94,16 @@
   "faq": {
     "items": [
       {
-        "question": "Apakah demo ini gratis?",
-        "answer": "Ya. Tidak ada pembayaran riil atau pengiriman email."
+        "question": "Apakah pembayaran tersedia di situs ini?",
+        "answer": "Belum. Harga paket mengikuti layanan FlashFrame. Pembayaran QRIS Midtrans Sandbox dan otomatisasi diuji pada sistem booth; tidak terhubung ke situs presentasi ini."
       },
       {
-        "question": "Berapa lama Gallery tersedia?",
-        "answer": "Maksimal 30 menit dan dapat hilang lebih awal saat server tidur, restart atau redeploy. Unduh sekarang."
+        "question": "Apakah foto atau data kontak dikirim ke server?",
+        "answer": "Tidak. Pemrosesan dan penyimpanan dilakukan di browser perangkat ini. Tidak ada invoice/email otomatis dari situs publik ini."
+      },
+      {
+        "question": "Bagaimana menyimpan hasil?",
+        "answer": "Gunakan tombol Simpan Foto, Simpan GIF, atau Simpan Video. Galeri browser tersedia maksimal 30 menit atau sampai data browser dihapus; tidak dapat dibuka di HP lain. MP4 bergantung pada dukungan browser."
       }
     ]
   },
